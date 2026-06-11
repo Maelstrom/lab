@@ -1,0 +1,14 @@
+{
+    "name": "zakaria/lab-project",
+    "authors": [
+        {
+            "name": "Maelstrom",
+            "email": "elouafi.zakaria@gmail.com"
+        }
+    ],
+    "require-dev": {
+        "phpunit/phpunit": "^13.2",
+        "phpstan/phpstan": "^2.2",
+        "squizlabs/php_codesniffer": "^4.0"
+    }
+}
